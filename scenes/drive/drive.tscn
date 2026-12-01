@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/drive/drive.gd" id="1_1ba1i"]
+
+[node name="Drive" type="Node3D" unique_id=1886882227]
+script = ExtResource("1_1ba1i")

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "train_explode",
+    "release": "v1",
+    "name_zh": "拆开列车",
+    "hub_icon": "train",
+    "hub_color": "#F28C28",
+    "miss_sfx": [
+      "sfx/miss_pop.ogg"
+    ]
+  }
+]

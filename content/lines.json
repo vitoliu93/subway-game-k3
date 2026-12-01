@@ -1,0 +1,154 @@
+[
+  {
+    "id": "sh_L1",
+    "number": 1,
+    "name_zh": "1号线",
+    "color": "#E3002B",
+    "color_name_zh": "红",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L2",
+    "number": 2,
+    "name_zh": "2号线",
+    "color": "#82BF25",
+    "color_name_zh": "绿",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L3",
+    "number": 3,
+    "name_zh": "3号线",
+    "color": "#FCD600",
+    "color_name_zh": "黄",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L4",
+    "number": 4,
+    "name_zh": "4号线",
+    "color": "#461D84",
+    "color_name_zh": "深紫",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L5",
+    "number": 5,
+    "name_zh": "5号线",
+    "color": "#944D9A",
+    "color_name_zh": "紫红",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L6",
+    "number": 6,
+    "name_zh": "6号线",
+    "color": "#D40068",
+    "color_name_zh": "品红",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L7",
+    "number": 7,
+    "name_zh": "7号线",
+    "color": "#ED6F00",
+    "color_name_zh": "橙",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L8",
+    "number": 8,
+    "name_zh": "8号线",
+    "color": "#0094D8",
+    "color_name_zh": "蓝",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L9",
+    "number": 9,
+    "name_zh": "9号线",
+    "color": "#87CAED",
+    "color_name_zh": "淡蓝",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L10",
+    "number": 10,
+    "name_zh": "10号线",
+    "color": "#C6AFD4",
+    "color_name_zh": "淡紫",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L11",
+    "number": 11,
+    "name_zh": "11号线",
+    "color": "#871C2B",
+    "color_name_zh": "深棕红",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L12",
+    "number": 12,
+    "name_zh": "12号线",
+    "color": "#007B61",
+    "color_name_zh": "深绿",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L13",
+    "number": 13,
+    "name_zh": "13号线",
+    "color": "#E799C0",
+    "color_name_zh": "粉",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L14",
+    "number": 14,
+    "name_zh": "14号线",
+    "color": "#616020",
+    "color_name_zh": "橄榄绿",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L15",
+    "number": 15,
+    "name_zh": "15号线",
+    "color": "#CAB48F",
+    "color_name_zh": "香槟金",
+    "release": "v1"
+  },
+  {
+    "id": "sh_L16",
+    "number": 16,
+    "name_zh": "16号线",
+    "color": "#98D1C0",
+    "color_name_zh": "水绿",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L17",
+    "number": 17,
+    "name_zh": "17号线",
+    "color": "#BC7970",
+    "color_name_zh": "浅棕",
+    "release": "v2"
+  },
+  {
+    "id": "sh_L18",
+    "number": 18,
+    "name_zh": "18号线",
+    "color": "#C4984F",
+    "color_name_zh": "土黄",
+    "release": "v2"
+  },
+  {
+    "id": "sh_LPJ",
+    "number": null,
+    "name_zh": "浦江线",
+    "color": "#B5B5B6",
+    "color_name_zh": "灰",
+    "release": "v2"
+  }
+]

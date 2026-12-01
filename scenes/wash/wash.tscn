@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/wash/wash.gd" id="1_ecnrh"]
+
+[node name="Wash" type="Node3D" unique_id=190028981]
+script = ExtResource("1_ecnrh")

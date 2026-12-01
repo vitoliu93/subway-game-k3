@@ -1,0 +1,82 @@
+[
+  {
+    "id": "straight",
+    "name_zh": "直道",
+    "voice": "piece_straight",
+    "color": "#4A90D9",
+    "cells": [[0, 0]],
+    "ports": [
+      { "cell": [0, 0], "side": "W" },
+      { "cell": [0, 0], "side": "E" }
+    ],
+    "routes": [{ "ports": [0, 1] }],
+    "release": "v2"
+  },
+  {
+    "id": "curve",
+    "name_zh": "弯道",
+    "voice": "piece_curve",
+    "color": "#F28C28",
+    "cells": [[0, 0]],
+    "ports": [
+      { "cell": [0, 0], "side": "W" },
+      { "cell": [0, 0], "side": "S" }
+    ],
+    "routes": [{ "ports": [0, 1] }],
+    "release": "v2"
+  },
+  {
+    "id": "uturn",
+    "name_zh": "大弯道",
+    "voice": "piece_uturn",
+    "color": "#6CC25B",
+    "cells": [[0, 0], [1, 0]],
+    "ports": [
+      { "cell": [0, 0], "side": "S" },
+      { "cell": [1, 0], "side": "S" }
+    ],
+    "routes": [{ "ports": [0, 1], "bend": 1.0 }],
+    "release": "v2"
+  },
+  {
+    "id": "switch_right",
+    "name_zh": "道岔",
+    "voice": "piece_switch",
+    "color": "#A66CD9",
+    "cells": [[0, 0]],
+    "ports": [
+      { "cell": [0, 0], "side": "W" },
+      { "cell": [0, 0], "side": "E" },
+      { "cell": [0, 0], "side": "S" }
+    ],
+    "routes": [{ "ports": [0, 1] }, { "ports": [0, 2] }],
+    "release": "v3"
+  },
+  {
+    "id": "switch_left",
+    "name_zh": "道岔",
+    "voice": "piece_switch",
+    "color": "#D96CA6",
+    "cells": [[0, 0]],
+    "ports": [
+      { "cell": [0, 0], "side": "W" },
+      { "cell": [0, 0], "side": "E" },
+      { "cell": [0, 0], "side": "N" }
+    ],
+    "routes": [{ "ports": [0, 1] }, { "ports": [0, 2] }],
+    "release": "v3"
+  },
+  {
+    "id": "garage",
+    "name_zh": "车库",
+    "voice": "piece_garage",
+    "color": "#8C9AA8",
+    "cells": [[0, 0]],
+    "ports": [
+      { "cell": [0, 0], "side": "W" },
+      { "cell": [0, 0], "side": "E" }
+    ],
+    "routes": [{ "ports": [0, 1] }],
+    "release": "v3"
+  }
+]

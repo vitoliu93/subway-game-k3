@@ -1,0 +1,401 @@
+[
+  {
+    "id": "hub",
+    "release": "v1",
+    "name_zh": "首页",
+    "miss_sfx": []
+  },
+  {
+    "id": "platform",
+    "release": "v1",
+    "name_zh": "站台",
+    "hub_icon": "platform",
+    "hub_color": "#5BB0E8",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "vehicle_id": "sh_01A05",
+    "sfx": {
+      "arrive": "sfx/arrive_chime.ogg",
+      "run": "sfx/train_run.ogg",
+      "brake": "sfx/brake.ogg",
+      "doors": "sfx/door_chime.ogg",
+      "cheer": "sfx/cheer.ogg",
+      "gate": "sfx/beep.ogg"
+    },
+    "set_hotspots": [
+      "train_head",
+      "pantograph",
+      "door",
+      "wheel",
+      "driver"
+    ],
+    "modes": [
+      "quiz",
+      "task"
+    ],
+    "tasks": [
+      {
+        "id": "task",
+        "icon": "flag",
+        "on_wrong": "prompt",
+        "steps": [
+          {
+            "hotspot": "door",
+            "action": "close_doors",
+            "voice": "task_close_doors"
+          },
+          {
+            "hotspot": "train_head",
+            "action": "depart",
+            "voice": "task_depart"
+          },
+          {
+            "hotspot": "station_sign",
+            "action": "arrive",
+            "voice": "task_arrive"
+          },
+          {
+            "hotspot": "door",
+            "action": "open_doors",
+            "voice": "task_open_doors"
+          }
+        ]
+      },
+      {
+        "id": "ride",
+        "icon": "rider",
+        "on_wrong": "name",
+        "steps": [
+          {
+            "hotspot": "gate",
+            "action": "pass_gate",
+            "voice": "ride_gate"
+          },
+          {
+            "hotspot": "safety_line",
+            "action": "wait_line",
+            "voice": "ride_line"
+          },
+          {
+            "hotspot": "door",
+            "action": "open_doors",
+            "voice": "ride_door"
+          },
+          {
+            "hotspot": "passenger",
+            "action": "board",
+            "voice": "ride_board"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "train_explode",
+    "release": "v1",
+    "name_zh": "拆开列车",
+    "hub_icon": "train",
+    "hub_color": "#F28C28",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "vehicle_id": "sh_01A05",
+    "set_hotspots": [
+      "train_head",
+      "cab",
+      "headlight",
+      "pantograph",
+      "aircon",
+      "door",
+      "window",
+      "belt",
+      "wheel",
+      "bogie",
+      "coupler"
+    ],
+    "hotspot_also": {
+      "door": "Train/Car*/Door*"
+    },
+    "sfx": {
+      "explode": "sfx/explode.ogg",
+      "cheer": "sfx/cheer.ogg"
+    },
+    "modes": [
+      "quiz"
+    ]
+  },
+  {
+    "id": "museum",
+    "release": "v1",
+    "name_zh": "图鉴",
+    "hub_icon": "museum",
+    "hub_color": "#6CC25B",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "horn": "sfx/horn.ogg",
+      "page": "sfx/whoosh.ogg",
+      "belt": "sfx/shine.ogg",
+      "cheer": "sfx/cheer.ogg"
+    },
+    "modes": [
+      "quiz"
+    ]
+  },
+  {
+    "id": "drive",
+    "release": "v1",
+    "name_zh": "驾驶",
+    "hub_icon": "drive",
+    "hub_color": "#E8607A",
+    "miss_sfx": [],
+    "vehicle_id": "sh_01A05",
+    "set_hotspots": [
+      "train_head"
+    ],
+    "assist": {
+      "zone": 30,
+      "idle_hint": 6,
+      "hint_after_pass": 2
+    },
+    "sfx": {
+      "lever": "sfx/switch.ogg",
+      "run": "sfx/drive_hum.ogg",
+      "brake": "sfx/brake.ogg",
+      "doors": "sfx/door_chime.ogg"
+    },
+    "stations": [
+      {
+        "id": "shanghai_station",
+        "name_zh": "上海火车站"
+      },
+      {
+        "id": "people_square",
+        "name_zh": "人民广场"
+      },
+      {
+        "id": "xujiahui",
+        "name_zh": "徐家汇"
+      }
+    ]
+  },
+  {
+    "id": "count",
+    "release": "v2",
+    "name_zh": "数一数",
+    "hub_icon": "count",
+    "hub_color": "#9B6BFF",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "count": "sfx/count.ogg",
+      "cheer": "sfx/cheer.ogg",
+      "doors": "sfx/door_chime.ogg",
+      "arrive": "sfx/arrive_chime.ogg",
+      "run": "sfx/train_run.ogg",
+      "brake": "sfx/brake.ogg"
+    },
+    "vehicles": [
+      "sh_01A05",
+      "sh_02A05",
+      "sh_03A01",
+      "sh_04A01",
+      "sh_07A01",
+      "sh_08C01",
+      "sh_09A02",
+      "sh_10A01",
+      "sh_14A01",
+      "sh_15A01"
+    ],
+    "rounds": [
+      {
+        "board": [1, 3],
+        "alight": [0, 0]
+      },
+      {
+        "board": [2, 4],
+        "alight": [0, 0]
+      },
+      {
+        "board": [2, 5],
+        "alight": [1, 2]
+      },
+      {
+        "board": [3, 6],
+        "alight": [1, 3]
+      },
+      {
+        "board": [4, 8],
+        "alight": [2, 3]
+      },
+      {
+        "board": [5, 10],
+        "alight": [2, 4]
+      }
+    ],
+    "ask": {
+      "show_after_recount": true,
+      "min_gap": 2,
+      "first_try_advance": true
+    }
+  },
+  {
+    "id": "match",
+    "release": "v2",
+    "name_zh": "配对",
+    "hub_icon": "match",
+    "hub_color": "#3FB8AF",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "horn": "sfx/horn.ogg",
+      "cheer": "sfx/cheer.ogg",
+      "run": "sfx/train_run.ogg",
+      "snap": "sfx/clunk.ogg"
+    },
+    "pick": {
+      "far_rounds": 999,
+      "far_gap": 0.5
+    }
+  },
+  {
+    "id": "puzzle",
+    "release": "v2",
+    "name_zh": "拼轨",
+    "hub_icon": "puzzle",
+    "hub_color": "#E8A33D",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "snap": "sfx/track_click.ogg",
+      "horn": "sfx/horn.ogg",
+      "shine": "sfx/shine.ogg",
+      "run": "sfx/train_run.ogg",
+      "cheer": "sfx/cheer.ogg"
+    }
+  },
+  {
+    "id": "linemap",
+    "release": "v3",
+    "name_zh": "线路图",
+    "hub_icon": "linemap",
+    "hub_color": "#7A8CE0",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "horn": "sfx/horn.ogg",
+      "run": "sfx/train_run.ogg",
+      "snap": "sfx/track_click.ogg",
+      "signal": "sfx/switch.ogg",
+      "hop": "sfx/sparkle.ogg",
+      "cheer": "sfx/cheer.ogg"
+    }
+  },
+  {
+    "id": "sandbox",
+    "release": "v3",
+    "name_zh": "沙盒",
+    "hub_icon": "sandbox",
+    "hub_color": "#C77DD9",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "snap": "sfx/track_click.ogg",
+      "turn": "sfx/track_turn.ogg",
+      "throw": "sfx/switch_throw.ogg",
+      "horn": "sfx/horn.ogg",
+      "run": "sfx/train_run.ogg",
+      "remove": "sfx/whoosh.ogg"
+    },
+    "sandbox": {
+      "board": [6, 4],
+      "tray": [
+        "straight",
+        "curve",
+        "uturn",
+        "switch_right",
+        "switch_left"
+      ],
+      "garage": {
+        "piece": "garage",
+        "at": [0, 1],
+        "rot": 0
+      },
+      "vehicle": "sh_01A05",
+      "cars": 2
+    }
+  },
+  {
+    "id": "wash",
+    "release": "v1",
+    "name_zh": "洗车",
+    "hub_icon": "wash",
+    "hub_color": "#4FC3E8",
+    "miss_sfx": [
+      "sfx/pop.ogg"
+    ],
+    "sfx": {
+      "scrub": "sfx/scrub.ogg",
+      "pop": "sfx/pop.ogg",
+      "splash": "sfx/splash.ogg",
+      "horn": "sfx/horn.ogg",
+      "run": "sfx/train_run.ogg",
+      "cheer": "sfx/cheer.ogg"
+    },
+    "wash": {
+      "vehicles": [
+        "sh_01A05",
+        "sh_02A05",
+        "sh_03A01",
+        "sh_04A01",
+        "sh_07A01",
+        "sh_08C01",
+        "sh_09A02",
+        "sh_10A01",
+        "sh_14A01",
+        "sh_15A01"
+      ],
+      "brush_px": 70,
+      "parts": [
+        {
+          "hotspot": "train_head",
+          "node": "Car1/Head",
+          "spots": 2
+        },
+        {
+          "hotspot": "window",
+          "node": "Car1/Windows/Window*",
+          "spots": 2
+        },
+        {
+          "hotspot": "door",
+          "node": "Car1/Door*",
+          "spots": 2
+        },
+        {
+          "hotspot": "belt",
+          "node": "Car1/Stripe",
+          "spots": 2
+        },
+        {
+          "hotspot": "wheel",
+          "node": "Car1/Bogies/Bogie*",
+          "spots": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "parent",
+    "release": "v1",
+    "name_zh": "家长区",
+    "miss_sfx": []
+  }
+]

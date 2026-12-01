@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sh_01A05",
+    "line_id": "sh_L1",
+    "name_zh": "1号线列车",
+    "nickname_zh": "胖头鱼",
+    "car_type": "A",
+    "real_formation": 8,
+    "game_cars": 3,
+    "model": "models/vehicles/sh_01A05.glb",
+    "head_style": "round",
+    "head_color": "line",
+    "doors_per_side": 5,
+    "driverless": false,
+    "hotspot_set": "metro_a_type",
+    "release": "v1"
+  }
+]

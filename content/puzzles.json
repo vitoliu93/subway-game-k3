@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ring",
+    "slots": [
+      { "piece": "curve", "at": [0, 0], "rot": 3 },
+      { "piece": "curve", "at": [1, 0], "rot": 0 },
+      { "piece": "curve", "at": [1, 1], "rot": 1 },
+      { "piece": "curve", "at": [0, 1], "rot": 2 }
+    ],
+    "fixed": 0,
+    "tray": ["curve", "curve", "curve"]
+  },
+  {
+    "id": "ring_u",
+    "slots": [
+      { "piece": "uturn", "at": [0, 0], "rot": 0 },
+      { "piece": "curve", "at": [1, 1], "rot": 1 },
+      { "piece": "curve", "at": [0, 1], "rot": 2 }
+    ],
+    "fixed": 2,
+    "tray": ["uturn", "curve"]
+  },
+  {
+    "id": "oval",
+    "slots": [
+      { "piece": "uturn", "at": [0, 1], "rot": 3 },
+      { "piece": "straight", "at": [1, 0], "rot": 0 },
+      { "piece": "uturn", "at": [2, 0], "rot": 1 },
+      { "piece": "straight", "at": [1, 1], "rot": 0 }
+    ],
+    "fixed": 0,
+    "tray": ["straight", "uturn", "straight"]
+  },
+  {
+    "id": "ring_plus",
+    "slots": [
+      { "piece": "curve", "at": [0, 0], "rot": 3 },
+      { "piece": "curve", "at": [1, 0], "rot": 0 },
+      { "piece": "curve", "at": [1, 1], "rot": 1 },
+      { "piece": "curve", "at": [0, 1], "rot": 2 }
+    ],
+    "fixed": 2,
+    "tray": ["curve", "straight", "curve", "curve"]
+  },
+  {
+    "id": "ring_u_plus",
+    "slots": [
+      { "piece": "uturn", "at": [0, 0], "rot": 0 },
+      { "piece": "curve", "at": [1, 1], "rot": 1 },
+      { "piece": "curve", "at": [0, 1], "rot": 2 }
+    ],
+    "fixed": 1,
+    "tray": ["straight", "uturn", "curve"]
+  },
+  {
+    "id": "oval_plus",
+    "slots": [
+      { "piece": "uturn", "at": [0, 1], "rot": 3 },
+      { "piece": "straight", "at": [1, 0], "rot": 0 },
+      { "piece": "uturn", "at": [2, 0], "rot": 1 },
+      { "piece": "straight", "at": [1, 1], "rot": 0 }
+    ],
+    "fixed": 2,
+    "tray": ["straight", "curve", "uturn", "straight"]
+  }
+]

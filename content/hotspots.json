@@ -1,0 +1,484 @@
+[
+  {
+    "id": "train_head",
+    "set": "metro",
+    "node": "Train/Car1/Head",
+    "name_zh": "车头",
+    "layers": [
+      {
+        "voice": "voice/train_head_1.ogg",
+        "text_zh": "车头"
+      },
+      {
+        "sfx": "sfx/horn.ogg",
+        "anim": "lights_blink"
+      },
+      {
+        "voice": "voice/train_head_3.ogg",
+        "text_zh": "车头开在最前面"
+      }
+    ],
+    "quiz": {
+      "text_zh": "车头在哪里？",
+      "voice": "voice/quiz_train_head.ogg"
+    }
+  },
+  {
+    "id": "pantograph",
+    "set": "metro",
+    "node": "Train/Car1/Pantograph",
+    "name_zh": "受电弓",
+    "layers": [
+      {
+        "voice": "voice/pantograph_1.ogg",
+        "text_zh": "受电弓"
+      },
+      {
+        "sfx": "sfx/spark.ogg",
+        "anim": "panto_up"
+      },
+      {
+        "voice": "voice/pantograph_3.ogg",
+        "text_zh": "它从电线上取电"
+      }
+    ],
+    "quiz": {
+      "text_zh": "受电弓在哪里？",
+      "voice": "voice/quiz_pantograph.ogg"
+    }
+  },
+  {
+    "id": "door",
+    "set": "metro",
+    "node": "Train/Car1/Door1",
+    "name_zh": "车门",
+    "layers": [
+      {
+        "voice": "voice/door_1.ogg",
+        "text_zh": "车门"
+      },
+      {
+        "sfx": "sfx/door_chime.ogg",
+        "anim": "doors_open"
+      },
+      {
+        "voice": "voice/door_3.ogg",
+        "text_zh": "等车停稳再上车"
+      }
+    ],
+    "quiz": {
+      "text_zh": "车门在哪里？",
+      "voice": "voice/quiz_door.ogg"
+    }
+  },
+  {
+    "id": "wheel",
+    "set": "metro",
+    "node": "Train/Car1/Wheels",
+    "name_zh": "车轮",
+    "layers": [
+      {
+        "voice": "voice/wheel_1.ogg",
+        "text_zh": "车轮"
+      },
+      {
+        "sfx": "sfx/clack.ogg",
+        "anim": "wheels_spin"
+      },
+      {
+        "voice": "voice/wheel_3.ogg",
+        "text_zh": "车轮在铁轨上跑"
+      }
+    ],
+    "quiz": {
+      "text_zh": "车轮在哪里？",
+      "voice": "voice/quiz_wheel.ogg"
+    }
+  },
+  {
+    "id": "headlight",
+    "set": "metro",
+    "node": "Train/Car1/Head/Headlight",
+    "name_zh": "车灯",
+    "layers": [
+      {
+        "voice": "voice/headlight_1.ogg",
+        "text_zh": "车灯"
+      },
+      {
+        "sfx": "sfx/ding.ogg",
+        "anim": "lights_blink"
+      },
+      {
+        "voice": "voice/headlight_3.ogg",
+        "text_zh": "车灯照亮隧道"
+      }
+    ],
+    "quiz": {
+      "text_zh": "车灯在哪里？",
+      "voice": "voice/quiz_headlight.ogg"
+    }
+  },
+  {
+    "id": "driver",
+    "set": "metro",
+    "node": "Train/Car1/Head/Driver",
+    "name_zh": "司机",
+    "layers": [
+      {
+        "voice": "voice/driver_1.ogg",
+        "text_zh": "司机"
+      },
+      {
+        "voice": "voice/driver_2.ogg",
+        "text_zh": "你好呀",
+        "anim": "driver_wave"
+      },
+      {
+        "voice": "voice/driver_3.ogg",
+        "text_zh": "司机在开地铁"
+      }
+    ],
+    "quiz": {
+      "text_zh": "司机在哪里？",
+      "voice": "voice/quiz_driver.ogg"
+    }
+  },
+  {
+    "id": "cab",
+    "set": "metro",
+    "node": "Train/Car1/Cab",
+    "name_zh": "驾驶室",
+    "layers": [
+      {
+        "voice": "voice/cab_1.ogg",
+        "text_zh": "驾驶室"
+      },
+      {
+        "sfx": "sfx/switch.ogg",
+        "anim": "cab_light"
+      },
+      {
+        "voice": "voice/cab_3.ogg",
+        "text_zh": "司机在这里开车"
+      }
+    ],
+    "quiz": {
+      "text_zh": "驾驶室在哪里？",
+      "voice": "voice/quiz_cab.ogg"
+    }
+  },
+  {
+    "id": "window",
+    "set": "metro",
+    "node": "Train/Car1/Windows",
+    "name_zh": "车窗",
+    "layers": [
+      {
+        "voice": "voice/window_1.ogg",
+        "text_zh": "车窗"
+      },
+      {
+        "sfx": "sfx/shine.ogg",
+        "anim": "window_shine"
+      },
+      {
+        "voice": "voice/window_3.ogg",
+        "text_zh": "从车窗看风景"
+      }
+    ],
+    "quiz": {
+      "text_zh": "车窗在哪里？",
+      "voice": "voice/quiz_window.ogg"
+    }
+  },
+  {
+    "id": "belt",
+    "set": "metro",
+    "node": "Train/Car1/Stripe",
+    "name_zh": "彩色腰带",
+    "layers": [
+      {
+        "voice": "voice/belt_1.ogg",
+        "text_zh": "彩色腰带"
+      },
+      {
+        "sfx": "sfx/sparkle.ogg",
+        "anim": "belt_flash"
+      },
+      {
+        "voice": "voice/belt_3.ogg",
+        "text_zh": "颜色告诉你几号线"
+      }
+    ],
+    "quiz": {
+      "text_zh": "彩色腰带在哪里？",
+      "voice": "voice/quiz_belt.ogg"
+    }
+  },
+  {
+    "id": "aircon",
+    "set": "metro",
+    "node": "Train/Car1/AirCon",
+    "name_zh": "空调",
+    "layers": [
+      {
+        "voice": "voice/aircon_1.ogg",
+        "text_zh": "空调"
+      },
+      {
+        "sfx": "sfx/whoosh.ogg",
+        "anim": "aircon_blow"
+      },
+      {
+        "voice": "voice/aircon_3.ogg",
+        "text_zh": "空调吹出凉风"
+      }
+    ],
+    "quiz": {
+      "text_zh": "空调在哪里？",
+      "voice": "voice/quiz_aircon.ogg"
+    }
+  },
+  {
+    "id": "coupler",
+    "set": "metro",
+    "node": "Train/Car1/Coupler",
+    "name_zh": "车钩",
+    "layers": [
+      {
+        "voice": "voice/coupler_1.ogg",
+        "text_zh": "车钩"
+      },
+      {
+        "sfx": "sfx/clunk.ogg",
+        "anim": "coupler_push"
+      },
+      {
+        "voice": "voice/coupler_3.ogg",
+        "text_zh": "车钩连起车厢"
+      }
+    ],
+    "quiz": {
+      "text_zh": "车钩在哪里？",
+      "voice": "voice/quiz_coupler.ogg"
+    }
+  },
+  {
+    "id": "bogie",
+    "set": "metro",
+    "node": "Train/Car1/Bogies",
+    "name_zh": "转向架",
+    "layers": [
+      {
+        "voice": "voice/bogie_1.ogg",
+        "text_zh": "转向架"
+      },
+      {
+        "sfx": "sfx/rattle.ogg",
+        "anim": "bogie_shake"
+      },
+      {
+        "voice": "voice/bogie_3.ogg",
+        "text_zh": "它帮列车转弯"
+      }
+    ],
+    "quiz": {
+      "text_zh": "转向架在哪里？",
+      "voice": "voice/quiz_bogie.ogg"
+    }
+  },
+  {
+    "id": "psd",
+    "scene": "platform",
+    "node": "Platform/ScreenDoors",
+    "name_zh": "屏蔽门",
+    "layers": [
+      {
+        "voice": "voice/psd_1.ogg",
+        "text_zh": "屏蔽门"
+      },
+      {
+        "sfx": "sfx/door_chime.ogg",
+        "anim": "psd_open"
+      },
+      {
+        "voice": "voice/psd_3.ogg",
+        "text_zh": "屏蔽门保护我们"
+      }
+    ],
+    "quiz": {
+      "text_zh": "屏蔽门在哪里？",
+      "voice": "voice/quiz_psd.ogg"
+    }
+  },
+  {
+    "id": "safety_line",
+    "scene": "platform",
+    "node": "Platform/SafetyLine",
+    "name_zh": "安全线",
+    "layers": [
+      {
+        "voice": "voice/safety_line_1.ogg",
+        "text_zh": "安全线"
+      },
+      {
+        "sfx": "sfx/beep.ogg",
+        "anim": "safety_flash"
+      },
+      {
+        "voice": "voice/safety_line_3.ogg",
+        "text_zh": "站在黄线后面"
+      }
+    ],
+    "quiz": {
+      "text_zh": "安全线在哪里？",
+      "voice": "voice/quiz_safety_line.ogg"
+    }
+  },
+  {
+    "id": "signal",
+    "scene": "platform",
+    "node": "Platform/Signal/Lamp",
+    "name_zh": "信号灯",
+    "layers": [
+      {
+        "voice": "voice/signal_1.ogg",
+        "text_zh": "信号灯"
+      },
+      {
+        "sfx": "sfx/ding.ogg",
+        "anim": "signal_green"
+      },
+      {
+        "voice": "voice/signal_3.ogg",
+        "text_zh": "绿灯亮了才能走"
+      }
+    ],
+    "quiz": {
+      "text_zh": "信号灯在哪里？",
+      "voice": "voice/quiz_signal.ogg"
+    }
+  },
+  {
+    "id": "station_sign",
+    "scene": "platform",
+    "node": "Platform/StationSign",
+    "name_zh": "站牌",
+    "layers": [
+      {
+        "voice": "voice/station_sign_1.ogg",
+        "text_zh": "站牌"
+      },
+      {
+        "sfx": "sfx/ding.ogg",
+        "anim": "sign_flash"
+      },
+      {
+        "voice": "voice/station_sign_3.ogg",
+        "text_zh": "看颜色认线路"
+      }
+    ],
+    "quiz": {
+      "text_zh": "站牌在哪里？",
+      "voice": "voice/quiz_station_sign.ogg"
+    }
+  },
+  {
+    "id": "gate",
+    "scene": "platform",
+    "node": "Platform/Gate",
+    "name_zh": "闸机",
+    "layers": [
+      {
+        "voice": "voice/gate_1.ogg",
+        "text_zh": "闸机"
+      },
+      {
+        "sfx": "sfx/beep.ogg",
+        "anim": "gate_open"
+      },
+      {
+        "voice": "voice/gate_3.ogg",
+        "text_zh": "刷卡才能进站"
+      }
+    ],
+    "quiz": {
+      "text_zh": "闸机在哪里？",
+      "voice": "voice/quiz_gate.ogg"
+    }
+  },
+  {
+    "id": "escalator",
+    "scene": "platform",
+    "node": "Platform/Escalator",
+    "name_zh": "自动扶梯",
+    "layers": [
+      {
+        "voice": "voice/escalator_1.ogg",
+        "text_zh": "自动扶梯"
+      },
+      {
+        "sfx": "sfx/escalator.ogg",
+        "anim": "escalator_fast"
+      },
+      {
+        "voice": "voice/escalator_3.ogg",
+        "text_zh": "站稳扶好扶手"
+      }
+    ],
+    "quiz": {
+      "text_zh": "自动扶梯在哪里？",
+      "voice": "voice/quiz_escalator.ogg"
+    }
+  },
+  {
+    "id": "passenger",
+    "scene": "platform",
+    "node": "Platform/Passenger",
+    "name_zh": "乘客",
+    "layers": [
+      {
+        "voice": "voice/passenger_1.ogg",
+        "text_zh": "乘客"
+      },
+      {
+        "voice": "voice/passenger_2.ogg",
+        "text_zh": "你好",
+        "anim": "passenger_wave"
+      },
+      {
+        "voice": "voice/passenger_3.ogg",
+        "text_zh": "先下车再上车"
+      }
+    ],
+    "quiz": {
+      "text_zh": "乘客在哪里？",
+      "voice": "voice/quiz_passenger.ogg"
+    }
+  },
+  {
+    "id": "staff",
+    "scene": "platform",
+    "node": "Platform/Staff",
+    "name_zh": "站务员",
+    "layers": [
+      {
+        "voice": "voice/staff_1.ogg",
+        "text_zh": "站务员"
+      },
+      {
+        "sfx": "sfx/whistle.ogg",
+        "anim": "staff_wave"
+      },
+      {
+        "voice": "voice/staff_3.ogg",
+        "text_zh": "有事找站务员"
+      }
+    ],
+    "quiz": {
+      "text_zh": "站务员在哪里？",
+      "voice": "voice/quiz_staff.ogg"
+    }
+  }
+]

@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "go_platform",
+    "text_zh": "去站台",
+    "voice": "voice/go_platform.ogg"
+  },
+  {
+    "id": "go_train_explode",
+    "text_zh": "拆开列车看看",
+    "voice": "voice/go_train_explode.ogg"
+  },
+  {
+    "id": "go_museum",
+    "text_zh": "看好多地铁",
+    "voice": "voice/go_museum.ogg"
+  },
+  {
+    "id": "go_drive",
+    "text_zh": "我来开地铁",
+    "voice": "voice/go_drive.ogg"
+  },
+  {
+    "id": "go_wash",
+    "text_zh": "给列车洗澡",
+    "voice": "voice/go_wash.ogg"
+  },
+  {
+    "id": "arrive_sh_L1",
+    "text_zh": "红色1号线来啦",
+    "voice": "voice/arrive_sh_L1.ogg"
+  },
+  {
+    "id": "sign_sh_L1",
+    "text_zh": "这是红色1号线",
+    "voice": "voice/sign_sh_L1.ogg"
+  },
+  {
+    "id": "arrive_sh_L2",
+    "text_zh": "绿色2号线来啦",
+    "voice": "voice/arrive_sh_L2.ogg"
+  },
+  {
+    "id": "sign_sh_L2",
+    "text_zh": "这是绿色2号线",
+    "voice": "voice/sign_sh_L2.ogg"
+  },
+  {
+    "id": "arrive_sh_L3",
+    "text_zh": "黄色3号线来啦",
+    "voice": "voice/arrive_sh_L3.ogg"
+  },
+  {
+    "id": "sign_sh_L3",
+    "text_zh": "这是黄色3号线",
+    "voice": "voice/sign_sh_L3.ogg"
+  },
+  {
+    "id": "arrive_sh_L4",
+    "text_zh": "深紫色4号线来啦",
+    "voice": "voice/arrive_sh_L4.ogg"
+  },
+  {
+    "id": "sign_sh_L4",
+    "text_zh": "这是深紫色4号线",
+    "voice": "voice/sign_sh_L4.ogg"
+  },
+  {
+    "id": "arrive_sh_L7",
+    "text_zh": "橙色7号线来啦",
+    "voice": "voice/arrive_sh_L7.ogg"
+  },
+  {
+    "id": "sign_sh_L7",
+    "text_zh": "这是橙色7号线",
+    "voice": "voice/sign_sh_L7.ogg"
+  },
+  {
+    "id": "arrive_sh_L8",
+    "text_zh": "蓝色8号线来啦",
+    "voice": "voice/arrive_sh_L8.ogg"
+  },
+  {
+    "id": "sign_sh_L8",
+    "text_zh": "这是蓝色8号线",
+    "voice": "voice/sign_sh_L8.ogg"
+  },
+  {
+    "id": "arrive_sh_L9",
+    "text_zh": "淡蓝色9号线来啦",
+    "voice": "voice/arrive_sh_L9.ogg"
+  },
+  {
+    "id": "sign_sh_L9",
+    "text_zh": "这是淡蓝色9号线",
+    "voice": "voice/sign_sh_L9.ogg"
+  },
+  {
+    "id": "arrive_sh_L10",
+    "text_zh": "淡紫色10号线来啦",
+    "voice": "voice/arrive_sh_L10.ogg"
+  },
+  {
+    "id": "sign_sh_L10",
+    "text_zh": "这是淡紫色10号线",
+    "voice": "voice/sign_sh_L10.ogg"
+  },
+  {
+    "id": "arrive_sh_L14",
+    "text_zh": "橄榄绿色14号线来啦",
+    "voice": "voice/arrive_sh_L14.ogg"
+  },
+  {
+    "id": "sign_sh_L14",
+    "text_zh": "这是橄榄绿色14号线",
+    "voice": "voice/sign_sh_L14.ogg"
+  },
+  {
+    "id": "arrive_sh_L15",
+    "text_zh": "香槟金色15号线来啦",
+    "voice": "voice/arrive_sh_L15.ogg"
+  },
+  {
+    "id": "sign_sh_L15",
+    "text_zh": "这是香槟金色15号线",
+    "voice": "voice/sign_sh_L15.ogg"
+  },
+  {
+    "id": "museum_name_sh_01A05",
+    "text_zh": "1号线列车，胖头鱼",
+    "voice": "voice/museum_name_sh_01A05.ogg"
+  },
+  {
+    "id": "museum_name_sh_02A05",
+    "text_zh": "2号线列车，绿灯侠",
+    "voice": "voice/museum_name_sh_02A05.ogg"
+  },
+  {
+    "id": "museum_name_sh_03A01",
+    "text_zh": "这是3号线列车",
+    "voice": "voice/museum_name_sh_03A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_04A01",
+    "text_zh": "这是4号线列车",
+    "voice": "voice/museum_name_sh_04A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_07A01",
+    "text_zh": "这是7号线列车",
+    "voice": "voice/museum_name_sh_07A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_08C01",
+    "text_zh": "这是8号线列车",
+    "voice": "voice/museum_name_sh_08C01.ogg"
+  },
+  {
+    "id": "museum_name_sh_09A02",
+    "text_zh": "这是9号线列车",
+    "voice": "voice/museum_name_sh_09A02.ogg"
+  },
+  {
+    "id": "museum_name_sh_10A01",
+    "text_zh": "这是10号线列车",
+    "voice": "voice/museum_name_sh_10A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_14A01",
+    "text_zh": "14号线列车，高达",
+    "voice": "voice/museum_name_sh_14A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_15A01",
+    "text_zh": "这是15号线列车",
+    "voice": "voice/museum_name_sh_15A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_05C01",
+    "text_zh": "这是5号线列车",
+    "voice": "voice/museum_name_sh_05C01.ogg"
+  },
+  {
+    "id": "museum_name_sh_06C01",
+    "text_zh": "这是6号线列车",
+    "voice": "voice/museum_name_sh_06C01.ogg"
+  },
+  {
+    "id": "museum_name_sh_11A01",
+    "text_zh": "这是11号线列车",
+    "voice": "voice/museum_name_sh_11A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_12A01",
+    "text_zh": "这是12号线列车",
+    "voice": "voice/museum_name_sh_12A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_13A02",
+    "text_zh": "这是13号线列车",
+    "voice": "voice/museum_name_sh_13A02.ogg"
+  },
+  {
+    "id": "museum_name_sh_16A01",
+    "text_zh": "这是16号线列车",
+    "voice": "voice/museum_name_sh_16A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_17A01",
+    "text_zh": "17号线列车，西柚",
+    "voice": "voice/museum_name_sh_17A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_18A01",
+    "text_zh": "18号线列车，闪电侠",
+    "voice": "voice/museum_name_sh_18A01.ogg"
+  },
+  {
+    "id": "museum_name_sh_PJ01",
+    "text_zh": "这是浦江线列车",
+    "voice": "voice/museum_name_sh_PJ01.ogg"
+  },
+  {
+    "id": "museum_line_sh_L1",
+    "text_zh": "它在1号线上跑",
+    "voice": "voice/museum_line_sh_L1.ogg"
+  },
+  {
+    "id": "museum_color_sh_L1",
+    "text_zh": "它是红色的",
+    "voice": "voice/museum_color_sh_L1.ogg"
+  },
+  {
+    "id": "museum_line_sh_L2",
+    "text_zh": "它在2号线上跑",
+    "voice": "voice/museum_line_sh_L2.ogg"
+  },
+  {
+    "id": "museum_color_sh_L2",
+    "text_zh": "它是绿色的",
+    "voice": "voice/museum_color_sh_L2.ogg"
+  },
+  {
+    "id": "museum_line_sh_L3",
+    "text_zh": "它在3号线上跑",
+    "voice": "voice/museum_line_sh_L3.ogg"
+  },
+  {
+    "id": "museum_color_sh_L3",
+    "text_zh": "它是黄色的",
+    "voice": "voice/museum_color_sh_L3.ogg"
+  },
+  {
+    "id": "museum_line_sh_L4",
+    "text_zh": "它在4号线上跑",
+    "voice": "voice/museum_line_sh_L4.ogg"
+  },
+  {
+    "id": "museum_color_sh_L4",
+    "text_zh": "它是深紫色的",
+    "voice": "voice/museum_color_sh_L4.ogg"
+  },
+  {
+    "id": "museum_line_sh_L7",
+    "text_zh": "它在7号线上跑",
+    "voice": "voice/museum_line_sh_L7.ogg"
+  },
+  {
+    "id": "museum_color_sh_L7",
+    "text_zh": "它是橙色的",
+    "voice": "voice/museum_color_sh_L7.ogg"
+  },
+  {
+    "id": "museum_line_sh_L8",
+    "text_zh": "它在8号线上跑",
+    "voice": "voice/museum_line_sh_L8.ogg"
+  },
+  {
+    "id": "museum_color_sh_L8",
+    "text_zh": "它是蓝色的",
+    "voice": "voice/museum_color_sh_L8.ogg"
+  },
+  {
+    "id": "museum_line_sh_L9",
+    "text_zh": "它在9号线上跑",
+    "voice": "voice/museum_line_sh_L9.ogg"
+  },
+  {
+    "id": "museum_color_sh_L9",
+    "text_zh": "它是淡蓝色的",
+    "voice": "voice/museum_color_sh_L9.ogg"
+  },
+  {
+    "id": "museum_line_sh_L10",
+    "text_zh": "它在10号线上跑",
+    "voice": "voice/museum_line_sh_L10.ogg"
+  },
+  {
+    "id": "museum_color_sh_L10",
+    "text_zh": "它是淡紫色的",
+    "voice": "voice/museum_color_sh_L10.ogg"
+  },
+  {
+    "id": "museum_line_sh_L14",
+    "text_zh": "它在14号线上跑",
+    "voice": "voice/museum_line_sh_L14.ogg"
+  },
+  {
+    "id": "museum_color_sh_L14",
+    "text_zh": "它是橄榄绿色的",
+    "voice": "voice/museum_color_sh_L14.ogg"
+  },
+  {
+    "id": "museum_line_sh_L15",
+    "text_zh": "它在15号线上跑",
+    "voice": "voice/museum_line_sh_L15.ogg"
+  },
+  {
+    "id": "museum_color_sh_L15",
+    "text_zh": "它是香槟金色的",
+    "voice": "voice/museum_color_sh_L15.ogg"
+  },
+  {
+    "id": "museum_line_sh_L5",
+    "text_zh": "它在5号线上跑",
+    "voice": "voice/museum_line_sh_L5.ogg"
+  },
+  {
+    "id": "museum_color_sh_L5",
+    "text_zh": "它是紫红色的",
+    "voice": "voice/museum_color_sh_L5.ogg"
+  },
+  {
+    "id": "museum_line_sh_L6",
+    "text_zh": "它在6号线上跑",
+    "voice": "voice/museum_line_sh_L6.ogg"
+  },
+  {
+    "id": "museum_color_sh_L6",
+    "text_zh": "它是品红色的",
+    "voice": "voice/museum_color_sh_L6.ogg"
+  },
+  {
+    "id": "museum_line_sh_L11",
+    "text_zh": "它在11号线上跑",
+    "voice": "voice/museum_line_sh_L11.ogg"
+  },
+  {
+    "id": "museum_color_sh_L11",
+    "text_zh": "它是深棕红色的",
+    "voice": "voice/museum_color_sh_L11.ogg"
+  },
+  {
+    "id": "museum_line_sh_L12",
+    "text_zh": "它在12号线上跑",
+    "voice": "voice/museum_line_sh_L12.ogg"
+  },
+  {
+    "id": "museum_color_sh_L12",
+    "text_zh": "它是深绿色的",
+    "voice": "voice/museum_color_sh_L12.ogg"
+  },
+  {
+    "id": "museum_line_sh_L13",
+    "text_zh": "它在13号线上跑",
+    "voice": "voice/museum_line_sh_L13.ogg"
+  },
+  {
+    "id": "museum_color_sh_L13",
+    "text_zh": "它是粉色的",
+    "voice": "voice/museum_color_sh_L13.ogg"
+  },
+  {
+    "id": "museum_line_sh_L16",
+    "text_zh": "它在16号线上跑",
+    "voice": "voice/museum_line_sh_L16.ogg"
+  },
+  {
+    "id": "museum_color_sh_L16",
+    "text_zh": "它是水绿色的",
+    "voice": "voice/museum_color_sh_L16.ogg"
+  },
+  {
+    "id": "museum_line_sh_L17",
+    "text_zh": "它在17号线上跑",
+    "voice": "voice/museum_line_sh_L17.ogg"
+  },
+  {
+    "id": "museum_color_sh_L17",
+    "text_zh": "它是浅棕色的",
+    "voice": "voice/museum_color_sh_L17.ogg"
+  },
+  {
+    "id": "museum_line_sh_L18",
+    "text_zh": "它在18号线上跑",
+    "voice": "voice/museum_line_sh_L18.ogg"
+  },
+  {
+    "id": "museum_color_sh_L18",
+    "text_zh": "它是土黄色的",
+    "voice": "voice/museum_color_sh_L18.ogg"
+  },
+  {
+    "id": "museum_line_sh_LPJ",
+    "text_zh": "它在浦江线上跑",
+    "voice": "voice/museum_line_sh_LPJ.ogg"
+  },
+  {
+    "id": "museum_color_sh_LPJ",
+    "text_zh": "它是灰色的",
+    "voice": "voice/museum_color_sh_LPJ.ogg"
+  },
+  {
+    "id": "drive_go",
+    "text_zh": "可以开车了",
+    "voice": "voice/drive_go.ogg"
+  },
+  {
+    "id": "drive_hint_push",
+    "text_zh": "往上推，开车啦",
+    "voice": "voice/drive_hint_push.ogg"
+  },
+  {
+    "id": "drive_hint_release",
+    "text_zh": "松手，车就停",
+    "voice": "voice/drive_hint_release.ogg"
+  },
+  {
+    "id": "drive_next_shanghai_station",
+    "text_zh": "前方到站上海火车站",
+    "voice": "voice/drive_next_shanghai_station.ogg"
+  },
+  {
+    "id": "drive_arrive_shanghai_station",
+    "text_zh": "上海火车站到了",
+    "voice": "voice/drive_arrive_shanghai_station.ogg"
+  },
+  {
+    "id": "drive_next_people_square",
+    "text_zh": "前方到站人民广场",
+    "voice": "voice/drive_next_people_square.ogg"
+  },
+  {
+    "id": "drive_arrive_people_square",
+    "text_zh": "人民广场站到了",
+    "voice": "voice/drive_arrive_people_square.ogg"
+  },
+  {
+    "id": "drive_next_xujiahui",
+    "text_zh": "前方到站徐家汇",
+    "voice": "voice/drive_next_xujiahui.ogg"
+  },
+  {
+    "id": "drive_arrive_xujiahui",
+    "text_zh": "徐家汇站到了",
+    "voice": "voice/drive_arrive_xujiahui.ogg"
+  },
+  {
+    "id": "mode_quiz",
+    "text_zh": "我们来找一找",
+    "voice": "voice/mode_quiz.ogg"
+  },
+  {
+    "id": "mode_task",
+    "text_zh": "我们来开地铁",
+    "voice": "voice/mode_task.ogg"
+  },
+  {
+    "id": "mode_explore",
+    "text_zh": "随便点点吧",
+    "voice": "voice/mode_explore.ogg"
+  },
+  {
+    "id": "quiz_found_1",
+    "text_zh": "找到啦！",
+    "voice": "voice/quiz_found_1.ogg"
+  },
+  {
+    "id": "quiz_found_2",
+    "text_zh": "对啦，真棒！",
+    "voice": "voice/quiz_found_2.ogg"
+  },
+  {
+    "id": "quiz_found_3",
+    "text_zh": "就是它！",
+    "voice": "voice/quiz_found_3.ogg"
+  },
+  {
+    "id": "task_close_doors",
+    "text_zh": "先关上车门",
+    "voice": "voice/task_close_doors.ogg"
+  },
+  {
+    "id": "task_depart",
+    "text_zh": "点车头，发车啦",
+    "voice": "voice/task_depart.ogg"
+  },
+  {
+    "id": "task_arrive",
+    "text_zh": "点站牌，车进站",
+    "voice": "voice/task_arrive.ogg"
+  },
+  {
+    "id": "task_open_doors",
+    "text_zh": "车到啦，开车门",
+    "voice": "voice/task_open_doors.ogg"
+  },
+  {
+    "id": "task_done",
+    "text_zh": "完成啦，真棒！",
+    "voice": "voice/task_done.ogg"
+  },
+  {
+    "id": "mode_ride",
+    "text_zh": "我来坐地铁",
+    "voice": "voice/mode_ride.ogg"
+  },
+  {
+    "id": "ride_gate",
+    "text_zh": "先刷卡进站",
+    "voice": "voice/ride_gate.ogg"
+  },
+  {
+    "id": "ride_line",
+    "text_zh": "站到黄线后面",
+    "voice": "voice/ride_line.ogg"
+  },
+  {
+    "id": "ride_door",
+    "text_zh": "车来啦，开车门",
+    "voice": "voice/ride_door.ogg"
+  },
+  {
+    "id": "ride_board",
+    "text_zh": "先下后上",
+    "voice": "voice/ride_board.ogg"
+  },
+  {
+    "id": "ride_done",
+    "text_zh": "坐上地铁啦",
+    "voice": "voice/ride_done.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L1",
+    "text_zh": "1号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L1.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L2",
+    "text_zh": "2号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L2.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L3",
+    "text_zh": "3号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L3.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L4",
+    "text_zh": "4号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L4.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L5",
+    "text_zh": "5号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L5.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L6",
+    "text_zh": "6号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L6.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L7",
+    "text_zh": "7号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L7.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L8",
+    "text_zh": "8号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L8.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L9",
+    "text_zh": "9号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L9.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L10",
+    "text_zh": "10号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L10.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L11",
+    "text_zh": "11号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L11.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L12",
+    "text_zh": "12号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L12.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L13",
+    "text_zh": "13号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L13.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L14",
+    "text_zh": "14号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L14.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L15",
+    "text_zh": "15号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L15.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L16",
+    "text_zh": "16号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L16.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L17",
+    "text_zh": "17号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L17.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_L18",
+    "text_zh": "18号线是哪辆？",
+    "voice": "voice/museum_quiz_sh_L18.ogg"
+  },
+  {
+    "id": "museum_quiz_sh_LPJ",
+    "text_zh": "浦江线是哪辆？",
+    "voice": "voice/museum_quiz_sh_LPJ.ogg"
+  },
+  {
+    "id": "go_count",
+    "text_zh": "数一数乘客",
+    "voice": "voice/go_count.ogg"
+  },
+  {
+    "id": "count_1",
+    "text_zh": "1",
+    "voice": "voice/count_1.ogg"
+  },
+  {
+    "id": "count_2",
+    "text_zh": "2",
+    "voice": "voice/count_2.ogg"
+  },
+  {
+    "id": "count_3",
+    "text_zh": "3",
+    "voice": "voice/count_3.ogg"
+  },
+  {
+    "id": "count_4",
+    "text_zh": "4",
+    "voice": "voice/count_4.ogg"
+  },
+  {
+    "id": "count_5",
+    "text_zh": "5",
+    "voice": "voice/count_5.ogg"
+  },
+  {
+    "id": "count_6",
+    "text_zh": "6",
+    "voice": "voice/count_6.ogg"
+  },
+  {
+    "id": "count_7",
+    "text_zh": "7",
+    "voice": "voice/count_7.ogg"
+  },
+  {
+    "id": "count_8",
+    "text_zh": "8",
+    "voice": "voice/count_8.ogg"
+  },
+  {
+    "id": "count_9",
+    "text_zh": "9",
+    "voice": "voice/count_9.ogg"
+  },
+  {
+    "id": "count_10",
+    "text_zh": "10",
+    "voice": "voice/count_10.ogg"
+  },
+  {
+    "id": "count_right_1",
+    "text_zh": "对啦，1个人",
+    "voice": "voice/count_right_1.ogg"
+  },
+  {
+    "id": "count_right_2",
+    "text_zh": "对啦，两个人",
+    "voice": "voice/count_right_2.ogg"
+  },
+  {
+    "id": "count_right_3",
+    "text_zh": "对啦，3个人",
+    "voice": "voice/count_right_3.ogg"
+  },
+  {
+    "id": "count_right_4",
+    "text_zh": "对啦，4个人",
+    "voice": "voice/count_right_4.ogg"
+  },
+  {
+    "id": "count_right_5",
+    "text_zh": "对啦，5个人",
+    "voice": "voice/count_right_5.ogg"
+  },
+  {
+    "id": "count_right_6",
+    "text_zh": "对啦，6个人",
+    "voice": "voice/count_right_6.ogg"
+  },
+  {
+    "id": "count_right_7",
+    "text_zh": "对啦，7个人",
+    "voice": "voice/count_right_7.ogg"
+  },
+  {
+    "id": "count_right_8",
+    "text_zh": "对啦，8个人",
+    "voice": "voice/count_right_8.ogg"
+  },
+  {
+    "id": "count_right_9",
+    "text_zh": "对啦，9个人",
+    "voice": "voice/count_right_9.ogg"
+  },
+  {
+    "id": "count_right_10",
+    "text_zh": "对啦，10个人",
+    "voice": "voice/count_right_10.ogg"
+  },
+  {
+    "id": "count_ask",
+    "text_zh": "上车了几个人？",
+    "voice": "voice/count_ask.ogg"
+  },
+  {
+    "id": "count_again",
+    "text_zh": "我们再数一数",
+    "voice": "voice/count_again.ogg"
+  },
+  {
+    "id": "count_board",
+    "text_zh": "点一点，请上车",
+    "voice": "voice/count_board.ogg"
+  },
+  {
+    "id": "count_off",
+    "text_zh": "有人下车啦",
+    "voice": "voice/count_off.ogg"
+  },
+  {
+    "id": "go_match",
+    "text_zh": "车头找号码",
+    "voice": "voice/go_match.ogg"
+  },
+  {
+    "id": "match_start",
+    "text_zh": "把车头拖到牌子上",
+    "voice": "voice/match_start.ogg"
+  },
+  {
+    "id": "match_done",
+    "text_zh": "全都配对啦",
+    "voice": "voice/match_done.ogg"
+  },
+  {
+    "id": "match_right_sh_L1",
+    "text_zh": "对，红色1号线",
+    "voice": "voice/match_right_sh_L1.ogg"
+  },
+  {
+    "id": "match_right_sh_L2",
+    "text_zh": "对，绿色2号线",
+    "voice": "voice/match_right_sh_L2.ogg"
+  },
+  {
+    "id": "match_right_sh_L3",
+    "text_zh": "对，黄色3号线",
+    "voice": "voice/match_right_sh_L3.ogg"
+  },
+  {
+    "id": "match_right_sh_L4",
+    "text_zh": "对，深紫色4号线",
+    "voice": "voice/match_right_sh_L4.ogg"
+  },
+  {
+    "id": "sign_sh_L5",
+    "text_zh": "这是紫红色5号线",
+    "voice": "voice/sign_sh_L5.ogg"
+  },
+  {
+    "id": "match_right_sh_L5",
+    "text_zh": "对，紫红色5号线",
+    "voice": "voice/match_right_sh_L5.ogg"
+  },
+  {
+    "id": "sign_sh_L6",
+    "text_zh": "这是品红色6号线",
+    "voice": "voice/sign_sh_L6.ogg"
+  },
+  {
+    "id": "match_right_sh_L6",
+    "text_zh": "对，品红色6号线",
+    "voice": "voice/match_right_sh_L6.ogg"
+  },
+  {
+    "id": "match_right_sh_L7",
+    "text_zh": "对，橙色7号线",
+    "voice": "voice/match_right_sh_L7.ogg"
+  },
+  {
+    "id": "match_right_sh_L8",
+    "text_zh": "对，蓝色8号线",
+    "voice": "voice/match_right_sh_L8.ogg"
+  },
+  {
+    "id": "match_right_sh_L9",
+    "text_zh": "对，淡蓝色9号线",
+    "voice": "voice/match_right_sh_L9.ogg"
+  },
+  {
+    "id": "match_right_sh_L10",
+    "text_zh": "对，淡紫色10号线",
+    "voice": "voice/match_right_sh_L10.ogg"
+  },
+  {
+    "id": "sign_sh_L11",
+    "text_zh": "这是深棕红色11号线",
+    "voice": "voice/sign_sh_L11.ogg"
+  },
+  {
+    "id": "match_right_sh_L11",
+    "text_zh": "对，深棕红色11号线",
+    "voice": "voice/match_right_sh_L11.ogg"
+  },
+  {
+    "id": "sign_sh_L12",
+    "text_zh": "这是深绿色12号线",
+    "voice": "voice/sign_sh_L12.ogg"
+  },
+  {
+    "id": "match_right_sh_L12",
+    "text_zh": "对，深绿色12号线",
+    "voice": "voice/match_right_sh_L12.ogg"
+  },
+  {
+    "id": "sign_sh_L13",
+    "text_zh": "这是粉色13号线",
+    "voice": "voice/sign_sh_L13.ogg"
+  },
+  {
+    "id": "match_right_sh_L13",
+    "text_zh": "对，粉色13号线",
+    "voice": "voice/match_right_sh_L13.ogg"
+  },
+  {
+    "id": "match_right_sh_L14",
+    "text_zh": "对，橄榄绿色14号线",
+    "voice": "voice/match_right_sh_L14.ogg"
+  },
+  {
+    "id": "match_right_sh_L15",
+    "text_zh": "对，香槟金色15号线",
+    "voice": "voice/match_right_sh_L15.ogg"
+  },
+  {
+    "id": "sign_sh_L16",
+    "text_zh": "这是水绿色16号线",
+    "voice": "voice/sign_sh_L16.ogg"
+  },
+  {
+    "id": "match_right_sh_L16",
+    "text_zh": "对，水绿色16号线",
+    "voice": "voice/match_right_sh_L16.ogg"
+  },
+  {
+    "id": "sign_sh_L17",
+    "text_zh": "这是浅棕色17号线",
+    "voice": "voice/sign_sh_L17.ogg"
+  },
+  {
+    "id": "match_right_sh_L17",
+    "text_zh": "对，浅棕色17号线",
+    "voice": "voice/match_right_sh_L17.ogg"
+  },
+  {
+    "id": "sign_sh_L18",
+    "text_zh": "这是土黄色18号线",
+    "voice": "voice/sign_sh_L18.ogg"
+  },
+  {
+    "id": "match_right_sh_L18",
+    "text_zh": "对，土黄色18号线",
+    "voice": "voice/match_right_sh_L18.ogg"
+  },
+  {
+    "id": "go_puzzle",
+    "text_zh": "来拼轨道",
+    "voice": "voice/go_puzzle.ogg"
+  },
+  {
+    "id": "puzzle_start",
+    "text_zh": "把轨道拼成圈",
+    "voice": "voice/puzzle_start.ogg"
+  },
+  {
+    "id": "puzzle_snap",
+    "text_zh": "拼上啦",
+    "voice": "voice/puzzle_snap.ogg"
+  },
+  {
+    "id": "puzzle_go",
+    "text_zh": "圈拼好啦，出发",
+    "voice": "voice/puzzle_go.ogg"
+  },
+  {
+    "id": "puzzle_done",
+    "text_zh": "转了两圈啦",
+    "voice": "voice/puzzle_done.ogg"
+  },
+  {
+    "id": "piece_straight",
+    "text_zh": "这是直道",
+    "voice": "voice/piece_straight.ogg"
+  },
+  {
+    "id": "piece_curve",
+    "text_zh": "这是弯道",
+    "voice": "voice/piece_curve.ogg"
+  },
+  {
+    "id": "piece_uturn",
+    "text_zh": "这是大弯道",
+    "voice": "voice/piece_uturn.ogg"
+  },
+  {
+    "id": "go_linemap",
+    "text_zh": "看线路图",
+    "voice": "voice/go_linemap.ogg"
+  },
+  {
+    "id": "linemap_name_house",
+    "text_zh": "小屋站",
+    "voice": "voice/linemap_name_house.ogg"
+  },
+  {
+    "id": "linemap_ask_house",
+    "text_zh": "我们去有房子的站",
+    "voice": "voice/linemap_ask_house.ogg"
+  },
+  {
+    "id": "linemap_name_tree",
+    "text_zh": "大树站",
+    "voice": "voice/linemap_name_tree.ogg"
+  },
+  {
+    "id": "linemap_ask_tree",
+    "text_zh": "我们去有大树的站",
+    "voice": "voice/linemap_ask_tree.ogg"
+  },
+  {
+    "id": "linemap_name_star",
+    "text_zh": "星星站",
+    "voice": "voice/linemap_name_star.ogg"
+  },
+  {
+    "id": "linemap_ask_star",
+    "text_zh": "我们去有星星的站",
+    "voice": "voice/linemap_ask_star.ogg"
+  },
+  {
+    "id": "linemap_name_tower",
+    "text_zh": "高塔站",
+    "voice": "voice/linemap_name_tower.ogg"
+  },
+  {
+    "id": "linemap_ask_tower",
+    "text_zh": "我们去有高塔的站",
+    "voice": "voice/linemap_ask_tower.ogg"
+  },
+  {
+    "id": "linemap_name_boat",
+    "text_zh": "轮船站",
+    "voice": "voice/linemap_name_boat.ogg"
+  },
+  {
+    "id": "linemap_ask_boat",
+    "text_zh": "我们去有船的站",
+    "voice": "voice/linemap_ask_boat.ogg"
+  },
+  {
+    "id": "linemap_name_sun",
+    "text_zh": "太阳站",
+    "voice": "voice/linemap_name_sun.ogg"
+  },
+  {
+    "id": "linemap_ask_sun",
+    "text_zh": "我们去有太阳的站",
+    "voice": "voice/linemap_ask_sun.ogg"
+  },
+  {
+    "id": "linemap_name_flower",
+    "text_zh": "花朵站",
+    "voice": "voice/linemap_name_flower.ogg"
+  },
+  {
+    "id": "linemap_ask_flower",
+    "text_zh": "我们去有花的站",
+    "voice": "voice/linemap_ask_flower.ogg"
+  },
+  {
+    "id": "linemap_mode_route",
+    "text_zh": "我们坐地铁",
+    "voice": "voice/linemap_mode_route.ogg"
+  },
+  {
+    "id": "linemap_mode_build",
+    "text_zh": "我们搭线路",
+    "voice": "voice/linemap_mode_build.ogg"
+  },
+  {
+    "id": "linemap_transfer_here",
+    "text_zh": "在这里换乘",
+    "voice": "voice/linemap_transfer_here.ogg"
+  },
+  {
+    "id": "linemap_transfer_done",
+    "text_zh": "换好车啦",
+    "voice": "voice/linemap_transfer_done.ogg"
+  },
+  {
+    "id": "linemap_arrive",
+    "text_zh": "到啦",
+    "voice": "voice/linemap_arrive.ogg"
+  },
+  {
+    "id": "linemap_red",
+    "text_zh": "红灯停",
+    "voice": "voice/linemap_red.ogg"
+  },
+  {
+    "id": "linemap_green",
+    "text_zh": "绿灯行",
+    "voice": "voice/linemap_green.ogg"
+  },
+  {
+    "id": "linemap_signal",
+    "text_zh": "红灯停，绿灯行",
+    "voice": "voice/linemap_signal.ogg"
+  },
+  {
+    "id": "linemap_build_start",
+    "text_zh": "从一站拖到另一站",
+    "voice": "voice/linemap_build_start.ogg"
+  },
+  {
+    "id": "linemap_build_transfer",
+    "text_zh": "这是换乘站",
+    "voice": "voice/linemap_build_transfer.ogg"
+  },
+  {
+    "id": "linemap_build_next",
+    "text_zh": "再搭一条线",
+    "voice": "voice/linemap_build_next.ogg"
+  },
+  {
+    "id": "linemap_build_done",
+    "text_zh": "线路搭好啦",
+    "voice": "voice/linemap_build_done.ogg"
+  },
+  {
+    "id": "go_sandbox",
+    "text_zh": "我们来搭铁路",
+    "voice": "voice/go_sandbox.ogg"
+  },
+  {
+    "id": "sandbox_start",
+    "text_zh": "拖轨道，让车开",
+    "voice": "voice/sandbox_start.ogg"
+  },
+  {
+    "id": "sandbox_switch",
+    "text_zh": "道岔扳过去啦",
+    "voice": "voice/sandbox_switch.ogg"
+  },
+  {
+    "id": "sandbox_busy",
+    "text_zh": "车在上面",
+    "voice": "voice/sandbox_busy.ogg"
+  },
+  {
+    "id": "sandbox_dead_end",
+    "text_zh": "前面没路啦",
+    "voice": "voice/sandbox_dead_end.ogg"
+  },
+  {
+    "id": "sandbox_go",
+    "text_zh": "出发啦",
+    "voice": "voice/sandbox_go.ogg"
+  },
+  {
+    "id": "sandbox_stop",
+    "text_zh": "停车啦",
+    "voice": "voice/sandbox_stop.ogg"
+  },
+  {
+    "id": "sandbox_reverse",
+    "text_zh": "倒车啦",
+    "voice": "voice/sandbox_reverse.ogg"
+  },
+  {
+    "id": "piece_switch",
+    "text_zh": "道岔",
+    "voice": "voice/piece_switch.ogg"
+  },
+  {
+    "id": "piece_garage",
+    "text_zh": "车库",
+    "voice": "voice/piece_garage.ogg"
+  },
+  {
+    "id": "wash_start",
+    "text_zh": "列车脏啦，擦一擦",
+    "voice": "voice/wash_start.ogg"
+  },
+  {
+    "id": "wash_clean_train_head",
+    "text_zh": "车头干净啦",
+    "voice": "voice/wash_clean_train_head.ogg"
+  },
+  {
+    "id": "wash_clean_window",
+    "text_zh": "车窗干净啦",
+    "voice": "voice/wash_clean_window.ogg"
+  },
+  {
+    "id": "wash_clean_door",
+    "text_zh": "车门干净啦",
+    "voice": "voice/wash_clean_door.ogg"
+  },
+  {
+    "id": "wash_clean_belt",
+    "text_zh": "腰带干净啦",
+    "voice": "voice/wash_clean_belt.ogg"
+  },
+  {
+    "id": "wash_clean_wheel",
+    "text_zh": "车轮干净啦",
+    "voice": "voice/wash_clean_wheel.ogg"
+  },
+  {
+    "id": "wash_done",
+    "text_zh": "洗干净啦，出发",
+    "voice": "voice/wash_done.ogg"
+  }
+]

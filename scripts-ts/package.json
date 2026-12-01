@@ -1,0 +1,21 @@
+{
+  "name": "metro-museum-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "bun src/validate.ts",
+    "gen-audio": "bun src/gen_audio.ts",
+    "play-report": "bun src/play_report.ts",
+    "test": "bun test",
+    "record-sheet": "bun src/record_sheet.ts",
+    "split-take": "bun src/split_take.ts",
+    "record-list": "bun src/record_list.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}

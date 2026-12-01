@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sh_L1",
+    "number": 1,
+    "name_zh": "1号线",
+    "color": "#E3002B",
+    "color_name_zh": "红",
+    "release": "v1"
+  }
+]

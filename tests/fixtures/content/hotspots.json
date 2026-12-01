@@ -1,0 +1,40 @@
+[
+  {
+    "id": "pantograph",
+    "scene": "train_explode",
+    "node": "Train/Car1/Pantograph",
+    "name_zh": "受电弓",
+    "layers": [
+      {
+        "voice": "voice/pantograph_name.ogg",
+        "text_zh": "受电弓"
+      },
+      {
+        "sfx": "sfx/spark.ogg",
+        "anim": "panto_up"
+      },
+      {
+        "voice": "voice/pantograph_fact.ogg",
+        "text_zh": "它从电线上取电"
+      }
+    ],
+    "quiz": {
+      "text_zh": "受电弓在哪里？",
+      "voice": "voice/quiz_where_pantograph.ogg"
+    }
+  },
+  {
+    "id": "coupler",
+    "set": "metro_a_type",
+    "node": "Train/Car1/Coupler",
+    "name_zh": "车钩",
+    "layers": [
+      {
+        "anim": "coupler_open"
+      },
+      {
+        "anim": "coupler_close"
+      }
+    ]
+  }
+]
